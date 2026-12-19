@@ -1,0 +1,241 @@
+/* Загальні налаштування */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Roboto Condensed", Arial, sans-serif;
+  background-color: #eef2ee;
+  color: #25332a;
+}
+
+/* Шапка сайту */
+header {
+  background-color: #b7cbbd;
+  padding: 16px 20px 14px;
+  border-bottom: 6px solid #9db4a4;
+}
+
+.header-top {
+  max-width: 1100px;
+  margin: 0 auto 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+header h1 {
+  margin: 0;
+  font-family: "Cinzel Decorative", Georgia, serif;
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #25332a;
+  text-shadow: 1px 2px 3px rgba(37, 51, 42, 0.16);
+}
+
+/* Панель навігації */
+nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  background-color: #d6e3da;
+  padding: 14px 10px;
+  border-radius: 6px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #25332a;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  text-decoration: underline;
+  color: #3f634d;
+}
+
+/* Основний вміст: ліва стаття + права бічна панель */
+main {
+  max-width: 1100px;
+  margin: 14px auto;
+  background-color: #b7cbbd;
+  padding: 14px;
+  border-radius: 8px;
+  display: flex;
+  gap: 14px;
+}
+
+article,
+aside {
+  background-color: #f6f9f7;
+  padding: 20px 24px;
+  border-radius: 6px;
+}
+
+article {
+  flex: 2.1;
+}
+
+aside {
+  flex: 1.1;
+  align-self: flex-start;
+}
+
+article section + section {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 2px dashed #c8d9ce;
+}
+
+article h2,
+aside h2 {
+  margin: 0 0 16px;
+  text-align: center;
+  font-family: "Cinzel Decorative", Georgia, serif;
+  font-size: clamp(1.35rem, 2.4vw, 1.9rem);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #385945;
+}
+
+article h3 {
+  margin: 22px 0 12px;
+  font-size: 1.35rem;
+  color: #3f634d;
+  border-bottom: 2px solid #b7cbbd;
+  padding-bottom: 4px;
+}
+
+article p {
+  font-size: 1.15rem;
+  line-height: 1.5;
+  margin: 0 0 16px;
+}
+
+/* Фото та підписи */
+.media-card {
+  margin: 0;
+}
+
+.media-card img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  display: block;
+  border-radius: 6px;
+}
+
+.media-card figcaption {
+  margin-top: 8px;
+  font-size: 0.98rem;
+  color: #4a5d52;
+}
+
+/* Списки у бічній панелі */
+.sidebar-list {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.sidebar-list li {
+  margin-bottom: 10px;
+  font-size: 1.08rem;
+  line-height: 1.4;
+}
+
+.sidebar-block {
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 2px dashed #c8d9ce;
+}
+
+/* Посилання */
+article a,
+aside a {
+  color: #3c6e52;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+article a:hover,
+aside a:hover {
+  text-decoration: underline;
+  color: #234432;
+}
+
+/* Таблиця розкладу */
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  font-size: 1.05rem;
+}
+
+th,
+td {
+  padding: 10px 12px;
+  border: 1px solid #c8d9ce;
+  text-align: left;
+}
+
+thead th {
+  background-color: #c8d9ce;
+  color: #25332a;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f2f7f4;
+}
+
+/* Підвал */
+footer {
+  background-color: #b7cbbd;
+  padding: 18px 20px;
+  font-size: 1.1rem;
+  line-height: 1.45;
+  text-align: center;
+  border-top: 6px solid #9db4a4;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* Адаптація для вузьких екранів */
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+    margin: 10px;
+  }
+
+  aside {
+    align-self: stretch;
+  }
+
+  .header-top {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
